@@ -91,6 +91,39 @@ Screenshots/02-it-group-membership.png
 - Group-based access control
 - Identity verification
 
+### Task 3: Department Group Management
+
+**Objective:** Create and verify department groups for IT, HR, and Finance.
+
+**Scenario:** SecureTech Solutions needs separate department groups to organize employee identities and prepare for department-specific access permissions.
+
+**Commands Used:**
+
+- `sudo groupadd it`
+- `sudo groupadd hr`
+- `sudo groupadd finance`
+- `getent group it hr finance`
+
+**Implementation:**
+1. Created the IT department group.
+2. Created the HR department group.
+3. Created the Finance department group.
+4. Verified all three groups using the `getent` command.
+
+**Results:**
+- Successfully created three department groups.
+- Verified that IT, HR, and Finance exist.
+- Established the foundation for group-based access control.
+
+**Evidence:**
+
+Screenshots/03-department-groups.png
+
+**IAM Concepts Demonstrated:**
+- Group provisioning
+- Identity organization
+- Group-based access management
+- Preparation for role-based access control
 ## Testing and Results
 To be documented after access control testing.
 
