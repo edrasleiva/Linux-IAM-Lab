@@ -1,5 +1,3 @@
-# Linux-IAM-Lab
-Hands-on Linux Identity and Access Management Cybersecurity Lab. 
 # Linux Identity and Access Management (IAM) Lab
 
 ## Project Overview
