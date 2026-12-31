@@ -21,7 +21,37 @@ The lab simulates a company called SecureTech Solutions, where employee accounts
 - GitHub
 
 ## Implementation
-To be documented as the lab progresses.
+### Task 1: User Account Provisioning
+
+**Objective:** Create a new employee account in Ubuntu Linux.
+
+**Scenario:** SecureTech Solutions hired Alice as an IT employee. As the IAM administrator, I was responsible for provisioning her account.
+
+**Commands Used:**
+
+sudo adduser Alice
+
+id Alice
+
+**Implementation:**
+1. Opened the Ubuntu terminal.
+2. Used the `adduser` command to create Alice's account.
+3. Configured a password for the new account.
+4. Verified account creation using the `id` command.
+
+**Results:**
+- Successfully created the user account Alice.
+- Verified that Alice was assigned UID 1002.
+- Confirmed that Alice belongs to the Alice and users groups.
+
+**Evidence:**
+
+![User Provisioning](Screenshots/01-user-provisioning.png)
+
+**IAM Concepts Demonstrated:**
+- Identity provisioning
+- User account management
+- Identity verification
 
 ## Testing and Results
 To be documented after access control testing.
