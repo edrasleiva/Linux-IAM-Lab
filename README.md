@@ -53,6 +53,44 @@ id Alice
 - User account management
 - Identity verification
 
+### Task 2: IT Group Creation and User Assignment
+
+**Objective:** Create an IT department group and assign an employee to it.
+
+**Scenario:** SecureTech Solutions requires employees to be organized into department groups to simplify access management.
+
+**Commands Used:**
+
+sudo groupadd it
+
+getent group it
+
+sudo usermod -aG it Alice
+
+id Alice
+
+**Implementation:**
+1. Created a Linux group named `it`.
+2. Verified the group using `getent group it`.
+3. Added Alice to the IT group using `usermod`.
+4. Verified Alice's group membership using `id Alice`.
+
+**Results:**
+- Successfully created the IT group.
+- Assigned group ID (GID) 1003.
+- Added Alice to the IT group.
+- Verified group membership.
+
+**Evidence:**
+
+Screenshots/02-it-group-membership.png
+
+**IAM Concepts Demonstrated:**
+- Group management
+- User-to-group assignment
+- Group-based access control
+- Identity verification
+
 ## Testing and Results
 To be documented after access control testing.
 
